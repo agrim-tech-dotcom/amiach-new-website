@@ -1,0 +1,266 @@
+{
+  "entries": {
+    "cmd-1796630007626": {
+      "key": "cmd-1796630007626",
+      "value": "{\"command\":\"cd \\\"C:\\\\ringerlabs-books\\\\project\\\\amiach-project\\\\amiach-website\\\" && git branch -a && echo \\\"---REMOTES---\\\" && git remote -v && echo \\\"---LOG---\\\" && git log --oneline -15\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:53:27.626Z",
+      "lastAccessed": "2026-12-07T07:53:27.626Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:53:27.626Z"
+    },
+    "cmd-1796630014861": {
+      "key": "cmd-1796630014861",
+      "value": "{\"command\":\"cd \\\"C:\\\\ringerlabs-books\\\\project\\\\amiach-project\\\\amiach-website\\\" && gh pr list --state open --limit 100 --json number,title,body,url,headRefName 2>&1\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:53:34.861Z",
+      "lastAccessed": "2026-12-07T07:53:34.861Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:53:34.861Z"
+    },
+    "cmd-1796630018387": {
+      "key": "cmd-1796630018387",
+      "value": "{\"command\":\"cd \\\"C:\\\\ringerlabs-books\\\\project\\\\amiach-project\\\\amiach-website\\\" && git log --all --oneline | grep -i \\\"next\\\" ; echo \\\"done\\\"; node -e \\\"console.log(require('./package.json').packageManager || 'no packageManager field')\\\"; ls | grep -i lock\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:53:38.387Z",
+      "lastAccessed": "2026-12-07T07:53:38.387Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:53:38.387Z"
+    },
+    "cmd-1796630025708": {
+      "key": "cmd-1796630025708",
+      "value": "{\"command\":\"cd \\\"C:\\\\ringerlabs-books\\\\project\\\\amiach-project\\\\amiach-website\\\" && git ls-files | grep -i lock && echo \\\"---status---\\\" && git status --short\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:53:45.708Z",
+      "lastAccessed": "2026-12-07T07:53:45.708Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:53:45.708Z"
+    },
+    "cmd-1796630034812": {
+      "key": "cmd-1796630034812",
+      "value": "{\"command\":\"cd \\\"C:\\\\ringerlabs-books\\\\project\\\\amiach-project\\\\amiach-website\\\" && git rev-parse --show-toplevel && echo \\\"---\\\" && ls node_modules/next/dist/docs 2>/dev/null | head -30\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:53:54.812Z",
+      "lastAccessed": "2026-12-07T07:53:54.812Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:53:54.812Z"
+    },
+    "cmd-1796630047353": {
+      "key": "cmd-1796630047353",
+      "value": "{\"command\":\"cd \\\"C:\\\\ringerlabs-books\\\\project\\\\amiach-project\\\\amiach-website\\\" && git worktree list\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:54:07.353Z",
+      "lastAccessed": "2026-12-07T07:54:07.353Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:54:07.353Z"
+    },
+    "cmd-1796630065962": {
+      "key": "cmd-1796630065962",
+      "value": "{\"command\":\"cd \\\"C:\\\\ringerlabs-books\\\\project\\\\amiach-project\\\\amiach-website\\\" && git worktree add -b upgrade/next-16.5.0 \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" main\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:54:25.962Z",
+      "lastAccessed": "2026-12-07T07:54:25.962Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:54:25.962Z"
+    },
+    "cmd-1796630080578": {
+      "key": "cmd-1796630080578",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && node -v && pnpm -v 2>&1 && npm -v\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:54:40.578Z",
+      "lastAccessed": "2026-12-07T07:54:40.578Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:54:40.578Z"
+    },
+    "cmd-1796630092138": {
+      "key": "cmd-1796630092138",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && ls -la | head -30 && echo \\\"---lockfiles---\\\" && ls | grep -i lock\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:54:52.138Z",
+      "lastAccessed": "2026-12-07T07:54:52.138Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:54:52.138Z"
+    },
+    "cmd-1796630166887": {
+      "key": "cmd-1796630166887",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && npm install --no-audit --no-fund 2>&1 | tail -40\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:56:06.887Z",
+      "lastAccessed": "2026-12-07T07:56:06.887Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:56:06.887Z"
+    },
+    "cmd-1796630229059": {
+      "key": "cmd-1796630229059",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && npm install next@16.5.0 eslint-config-next@16.5.0 --no-audit --no-fund 2>&1 | tail -40\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:57:09.059Z",
+      "lastAccessed": "2026-12-07T07:57:09.059Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:57:09.059Z"
+    },
+    "cmd-1796630238117": {
+      "key": "cmd-1796630238117",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && npx next --version 2>&1 && echo \\\"---\\\" && node -e \\\"const p=require('./package.json'); console.log(p.dependencies.next, p.devDependencies['eslint-config-next'])\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:57:18.117Z",
+      "lastAccessed": "2026-12-07T07:57:18.117Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:57:18.117Z"
+    },
+    "cmd-1796630246939": {
+      "key": "cmd-1796630246939",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && find node_modules -path \\\"*next/dist/docs*agentUpgrade.md\\\" 2>/dev/null\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:57:26.939Z",
+      "lastAccessed": "2026-12-07T07:57:26.939Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:57:26.939Z"
+    },
+    "cmd-1796630270819": {
+      "key": "cmd-1796630270819",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && npx tsc --noEmit 2>&1 | tail -60\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:57:50.819Z",
+      "lastAccessed": "2026-12-07T07:57:50.819Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:57:50.819Z"
+    },
+    "cmd-1796630295154": {
+      "key": "cmd-1796630295154",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && npm run lint 2>&1 | tail -60\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:58:15.154Z",
+      "lastAccessed": "2026-12-07T07:58:15.154Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:58:15.154Z"
+    },
+    "cmd-1796630303688": {
+      "key": "cmd-1796630303688",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && npm run build 2>&1 | tail -80\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:58:23.688Z",
+      "lastAccessed": "2026-12-07T07:58:23.688Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:58:23.688Z"
+    },
+    "cmd-1796630311222": {
+      "key": "cmd-1796630311222",
+      "value": "{\"command\":\"echo \\\"NODE_ENV=$NODE_ENV\\\"; echo \\\"exit check\\\"; cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && env | grep -i node_env\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:58:31.222Z",
+      "lastAccessed": "2026-12-07T07:58:31.222Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:58:31.222Z"
+    },
+    "cmd-1796630340001": {
+      "key": "cmd-1796630340001",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && NODE_ENV=production npm run build 2>&1 | tail -100\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:59:00.001Z",
+      "lastAccessed": "2026-12-07T07:59:00.001Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:59:00.001Z"
+    },
+    "cmd-1796630346627": {
+      "key": "cmd-1796630346627",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && git status --short && echo \\\"---diff---\\\" && git diff --stat\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:59:06.627Z",
+      "lastAccessed": "2026-12-07T07:59:06.627Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:59:06.627Z"
+    },
+    "cmd-1796630355209": {
+      "key": "cmd-1796630355209",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && git add next.config.ts package.json package-lock.json && git status --short\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:59:15.209Z",
+      "lastAccessed": "2026-12-07T07:59:15.209Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:59:15.209Z"
+    },
+    "cmd-1796630366135": {
+      "key": "cmd-1796630366135",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && git commit -m \\\"$(cat <<'EOF'\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:59:26.135Z",
+      "lastAccessed": "2026-12-07T07:59:26.135Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:59:26.135Z"
+    },
+    "cmd-1796630380212": {
+      "key": "cmd-1796630380212",
+      "value": "{\"command\":\"pnpm --loglevel=error dlx next@16.6.0-canary.6 internal report-agent-upgrade 142ad593-1307-4cc4-a063-6f0ea1bd401c success 2>&1\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T07:59:40.212Z",
+      "lastAccessed": "2026-12-07T07:59:40.212Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T07:59:40.212Z"
+    },
+    "cmd-1796630618000": {
+      "key": "cmd-1796630618000",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && gh pr list --state open --limit 100 --json number,title,headRefName 2>&1\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T08:03:38.000Z",
+      "lastAccessed": "2026-12-07T08:03:38.000Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T08:03:38.000Z"
+    },
+    "cmd-1796630626102": {
+      "key": "cmd-1796630626102",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && git push -u origin upgrade/next-16.5.0 2>&1\",\"exitCode\":128,\"success\":false}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T08:03:46.102Z",
+      "lastAccessed": "2026-12-07T08:03:46.102Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T08:03:46.102Z"
+    },
+    "cmd-1796630636423": {
+      "key": "cmd-1796630636423",
+      "value": "{\"command\":\"gh auth status 2>&1\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T08:03:56.423Z",
+      "lastAccessed": "2026-12-07T08:03:56.423Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T08:03:56.423Z"
+    },
+    "cmd-1796630652697": {
+      "key": "cmd-1796630652697",
+      "value": "{\"command\":\"gh auth switch --user sikarwar2010 2>&1 && gh auth status 2>&1 | head -6\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T08:04:12.697Z",
+      "lastAccessed": "2026-12-07T08:04:12.697Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T08:04:12.697Z"
+    },
+    "cmd-1796630664895": {
+      "key": "cmd-1796630664895",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && git push -u origin upgrade/next-16.5.0 2>&1\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T08:04:24.895Z",
+      "lastAccessed": "2026-12-07T08:04:24.895Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T08:04:24.895Z"
+    },
+    "cmd-1796630681692": {
+      "key": "cmd-1796630681692",
+      "value": "{\"command\":\"cd \\\"C:/ringerlabs-books/project/amiach-project/amiach-website-worktree-next-16.5.0\\\" && gh pr create --draft --title \\\"chore: upgrade Next.js 16.4.2 -> 16.5.0 (security)\\\" --body \\\"$(cat <<'EOF'\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T08:04:41.692Z",
+      "lastAccessed": "2026-12-07T08:04:41.692Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T08:04:41.692Z"
+    },
+    "cmd-1796630689839": {
+      "key": "cmd-1796630689839",
+      "value": "{\"command\":\"gh auth switch --user agrim-tech-dotcom 2>&1\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2026-12-07T08:04:49.839Z",
+      "lastAccessed": "2026-12-07T08:04:49.839Z",
+      "accessCount": 0,
+      "expiresAt": "2027-01-06T08:04:49.839Z"
+    }
+  },
+  "version": "3.0.0"
+}
