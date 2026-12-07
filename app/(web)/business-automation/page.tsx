@@ -3,25 +3,13 @@
 import React from "react";
 import Link from "next/link";
 import {
-  ArrowRight,
-  ArrowUpRight,
-  BarChart3,
   CheckCircle2,
   Code2,
   FileText,
   Lightbulb,
   MessageSquare,
   Rocket,
-  Sparkles,
   TrendingUp,
-  Database,
-  Server,
-  Network,
-  Radio,
-  Gauge,
-  ShieldCheck,
-  Workflow,
-  Layers3,
 } from "lucide-react";
 
 import { Navbar } from "@/components/navbar";

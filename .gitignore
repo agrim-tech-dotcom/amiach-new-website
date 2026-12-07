@@ -40,3 +40,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# package manager: this project uses pnpm only (see "packageManager" in package.json)
+package-lock.json
+yarn.lock
+bun.lockb
+bun.lock
+
+# local AI/agent tooling state
+.claude-flow/
+.swarm/
