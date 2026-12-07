@@ -19,7 +19,6 @@ import {
   X,
   Search,
   PenTool,
-  Cpu,
   Rocket,
 } from "lucide-react";
 import { Navbar } from "@/components/navbar";

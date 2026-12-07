@@ -2,14 +2,12 @@
 
 import React from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion, Variants } from "framer-motion";
 import {
   Lightbulb,
   ShieldCheck,
   Users,
   TrendingUp,
-  ArrowRight,
 } from "lucide-react";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
